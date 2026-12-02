@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Docusign": {
+      "type": "http",
+      "url": "https://mcp.docusign.com/mcp"
+    }
+  }
+}
