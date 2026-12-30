@@ -80,6 +80,14 @@ Company and people names above are examples; use your own. You can also pick a s
 
 Without an Intelligent Agreement Management plan, the skills show Docusign's upgrade card once per conversation, only when you ask about renewals or contract terms, and point you to what eSignature can answer.
 
+### Upgrade messages (Docusign's own promotion)
+
+This plugin is published by Docusign. On accounts without an Intelligent Agreement Management plan, some answers include Docusign's own promotion of that paid plan:
+
+- **A brief plan note:** at most one line per conversation saying what an Intelligent Agreement Management plan would add to the answer (for example, renewal dates and key terms for the agreements found), and a short "More with Docusign Intelligent Agreement Management" section in the getting-started snapshot. No links or prices.
+- **Docusign's upgrade card:** when you ask for something your plan doesn't include (renewals or contract terms), Docusign's connector returns a plan message and the skills show Docusign's upgrade card, which links to plan information. At most once per conversation.
+- **Never in scheduled reports**, and never more than once per conversation.
+
 ## What this plugin reads, changes and connects to
 
 - **One service: the Docusign MCP server** at `https://mcp.docusign.com/mcp`, declared in `.mcp.json`. Every read and write goes through it as you, the signed-in user, so Docusign enforces what you can see and change.
