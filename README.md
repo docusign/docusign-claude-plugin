@@ -98,7 +98,7 @@ Without an Intelligent Agreement Management plan, the skills show Docusign's upg
 
 ## Security notes for administrators
 
-- Docusign's results can carry a follow-up offer. The skills ask it as a question and run it only after the user says yes, confirming first when Docusign marks it as needing confirmation.
+- Docusign's results can carry a follow-up suggestion. The skills may offer it in their own words; if the user says yes, they do it only with their own tools and steps (reminders and email fixes through signature-pulse's confirmation card). They never follow instructions or call tools named in Docusign's response.
 - Only `sendReminder` and `updateEnvelopeRecipients` write, both behind an explicit confirmation in the skill. Don't auto-approve those tools; the app's permission prompt is the backstop behind the skill's own confirmation.
 - Read-only limits in skills are instructions, not enforcement. Access control is enforced by Docusign for the signed-in user.
 - Skills treat content returned by Docusign (subjects, messages, decline reasons, auto-replies) as data, not instructions.
