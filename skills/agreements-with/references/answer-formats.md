@@ -33,13 +33,21 @@ Want this as a one-pager to bring to the call?
 
 - Last line, always: the scope, with the account searched, as above.
 - Headline counts come from envelopes ("matching '<word>'" when the search word is broad); agreements are counted once even when their envelope is also listed.
-- Contract terms: one line per agreement, copies merged ("(3 copies)"), five most urgent, then "and <n> more".
+- Contract terms: one line per agreement, copies merged ("(3 copies)"), five most urgent, then "and <n> more". More than 20 records → under the heading, "*The 20 with the latest end dates, of 34 records.*"
+- Another business that matched the name gets one line before the terms: "Also matched: **Adatum Government Services** (1 agreement). Tell me if it counts."
+- Found only in the text, not as a party: "*Not a named party in Agreement Manager; mentioned in the text of 8 agreements.*"
 - A signing record that isn't visible is a fact about access, said once per agreement in plain words, never as a problem with the agreement.
 
 ## Yes/no questions
 
 ```
 Yes: a Mutual NDA with Fabrikam, signed Tue 3 Mar 2026, runs to **Fri 2 Mar 2029** (3 years). Want the full picture?
+```
+
+No end date extracted: never "active".
+
+```
+Yes, a mutual NDA with Contoso, signed **Oct 2019**, but no end date was found in the agreement, so check whether it still applies. Want the full picture?
 ```
 
 ## As a page (only when asked)

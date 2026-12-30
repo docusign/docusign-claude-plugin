@@ -6,7 +6,7 @@ Follow the format that fits. Names below are invented; use the account's real da
 
 ```
 **Signing recap · last 45 days** · agreements you sent · Northwind Example – US
-**42** completed ↑ 18% · typical time to sign **1.6 days** · **3** declined · **6** voided (4 expired)
+**42** completed ↑ 18% · typical time to sign **1.6 days** (from the 20 most recently completed) · **3** declined · **6** voided (4 expired)
 
 **Worth knowing:** completions are up, and most expiries were sent to one customer's legal team.
 
@@ -22,7 +22,7 @@ Normal markdown, not a code block. The headline lines, one "worth knowing" sente
 
 - Everyone: "**Signing recap · last 45 days** · agreements you can see in Northwind Example – US", last line "*Covers what your Docusign permissions let you see.*"
 - Specific people: headline "· Priya's and Lee's agreements ·", one line each, "**Priya** · 14 completed ↑ 22% · 2 declined", exact; same last line as everyone.
-- Voids: "**6** voided (4 expired, 1 deleted)".
+- Voids: "**6** voided (4 expired, 1 deleted)"; with reasons missing, "**6** voided (reasons not returned for 4)".
 
 ## As a page (only when asked)
 
