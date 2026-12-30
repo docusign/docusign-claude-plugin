@@ -1,7 +1,7 @@
 {
   "name": "docusign",
   "displayName": "Docusign",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "For agreement senders, sales and HR ops, procurement and account teams: a signature pulse that finds and fixes stalled agreements, a signing recap with exact counts, agreements with any company or person, and, on Intelligent Agreement Management plans, a renewal radar. Requires the Docusign connector.",
   "author": {
     "name": "Docusign, Inc.",
