@@ -70,7 +70,7 @@ Want 31–60 days next, or the full picture with Contoso first?
 ```
 
 - Headline counts are agreements per lane, copies counted once. Leave out lanes with no rows and closed-window lines with nothing to say.
-- A search with more pages: keep the counts, add one line naming what was cut off ("Agreements with only a total value: the first 20 shown, not in date order"), and offer the slices.
+- A search with more pages: the headline adds the window's records ("**53** records expire in the window, copies and drafts included; the 20 soonest are below"), the value at stake says "for the agreements shown", and the closing offer is a slice. Auto-renewals are shown in full unless their own search had more.
 - Over five rows in a lane: "and 5 more, the largest **Woodgrove** (USD 3,400,000 a year, ends Sat 30 Jan)".
 
 ## As a page (only when asked)

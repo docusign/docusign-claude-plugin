@@ -78,7 +78,7 @@ Company and people names above are examples; use your own. You can also pick a s
 | Agreements with… | Yes | Adds contract terms and renewal dates |
 | Renewal radar | No | Yes |
 
-Without an Intelligent Agreement Management plan, the skills show Docusign's plan message and point you to what eSignature can answer.
+Without an Intelligent Agreement Management plan, the skills show Docusign's upgrade card once per conversation, only when you ask about renewals or contract terms, and point you to what eSignature can answer.
 
 ## What this plugin reads, changes and connects to
 
@@ -98,6 +98,7 @@ Without an Intelligent Agreement Management plan, the skills show Docusign's pla
 
 ## Security notes for administrators
 
+- Docusign's results can carry a follow-up offer. The skills ask it as a question and run it only after the user says yes, confirming first when Docusign marks it as needing confirmation.
 - Only `sendReminder` and `updateEnvelopeRecipients` write, both behind an explicit confirmation in the skill. Don't auto-approve those tools; the app's permission prompt is the backstop behind the skill's own confirmation.
 - Read-only limits in skills are instructions, not enforcement. Access control is enforced by Docusign for the signed-in user.
 - Skills treat content returned by Docusign (subjects, messages, decline reasons, auto-replies) as data, not instructions.
